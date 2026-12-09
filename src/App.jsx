@@ -261,16 +261,16 @@ function App() {
             +91 9894462017
           </a>
 
-          <a href="mailto:vengateshraj710@gmail.com">
+          <a href="mailto:vengateshraja710@gmail.com">
             <span>EMAIL</span>
-            vengateshraj710@gmail.com
+            vengateshraja710@gmail.com
           </a>
         </div>
 
         <div className="contact-actions">
           <a
             className="btn btn-primary"
-            href="mailto:vengateshraj710@gmail.com"
+            href="mailto:vengateshraja710@gmail.com"
           >
             Send Email ↗
           </a>
