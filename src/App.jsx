@@ -51,6 +51,8 @@ const projects = [
 ];
 
 function App() {
+  const resumeUrl = `${import.meta.env.BASE_URL}Vengatesh_R_Resume.pdf`;
+
   return (
     <main>
       <nav className="navbar">
@@ -91,13 +93,22 @@ function App() {
             <a className="btn btn-primary" href="#projects">
               Explore My Work <span>↗</span>
             </a>
+
             <a
               className="btn btn-outline"
-              href="https://github.com/vengateshraja710-lang"
+              href={resumeUrl}
               target="_blank"
               rel="noreferrer"
             >
-              GitHub Profile ↗
+              View Resume ↗
+            </a>
+
+            <a
+              className="btn btn-outline"
+              href={resumeUrl}
+              download="Vengatesh_R_Resume.pdf"
+            >
+              Download Resume ↓
             </a>
           </div>
 
@@ -120,14 +131,17 @@ function App() {
         <div className="hero-visual">
           <div className="orbit orbit-one"></div>
           <div className="orbit orbit-two"></div>
+
           <div className="monogram">
             <span>V</span>
             <span>R</span>
           </div>
+
           <div className="visual-caption">
             <span>ENGINEERING</span>
             <span>EXCELLENCE</span>
           </div>
+
           <div className="visual-star">✦</div>
         </div>
 
@@ -142,11 +156,13 @@ function App() {
 
         <div className="about-content">
           <div className="about-mark">“</div>
+
           <div>
             <p className="about-lead">
               I am a Software Developer with 4+ years of experience in
               enterprise application development.
             </p>
+
             <p className="about-description">
               My expertise includes C#, .NET Core, .NET 8, RESTful Web APIs,
               PostgreSQL, SQL Server, WPF and XAML. I also work with React.js
@@ -161,6 +177,7 @@ function App() {
         <div className="section-heading">
           <p className="section-label">02 / TECHNICAL EXPERTISE</p>
           <h2>My Technical <span>Arsenal.</span></h2>
+
           <p className="section-subtitle">
             Technologies and tools I use to build modern software solutions.
           </p>
@@ -170,7 +187,9 @@ function App() {
           {skills.map((group, index) => (
             <article className="skill-card" key={group.title}>
               <span className="card-number">0{index + 1}</span>
+
               <h3>{group.title}</h3>
+
               <div className="skill-tags">
                 {group.items.map((skill) => (
                   <span key={skill}>{skill}</span>
@@ -185,6 +204,7 @@ function App() {
         <div className="section-heading">
           <p className="section-label">03 / SELECTED WORK</p>
           <h2>Projects that <span>Make an Impact.</span></h2>
+
           <p className="section-subtitle">
             A selection of applications and concepts reflecting my technical
             interests and development experience.
@@ -200,7 +220,9 @@ function App() {
               </div>
 
               <div className="project-symbol">✧</div>
+
               <h3>{project.title}</h3>
+
               <p>{project.description}</p>
 
               <div className="project-tech">
@@ -224,23 +246,53 @@ function App() {
 
       <section className="contact-section section" id="contact">
         <p className="section-label">04 / GET IN TOUCH</p>
-        <h2>Let's Build Something <span>Exceptional.</span></h2>
+
+        <h2>
+          Let's Build Something <span>Exceptional.</span>
+        </h2>
+
         <p>
           Interested in collaboration or new opportunities? Let's connect.
         </p>
-        <a
-          className="btn btn-primary"
-          href="https://github.com/vengateshraja710-lang"
-          target="_blank"
-          rel="noreferrer"
-        >
-          Connect on GitHub ↗
-        </a>
+
+        <div className="contact-details">
+          <a href="tel:+919894462017">
+            <span>PHONE</span>
+            +91 9894462017
+          </a>
+
+          <a href="mailto:vengateshraj710@gmail.com">
+            <span>EMAIL</span>
+            vengateshraj710@gmail.com
+          </a>
+        </div>
+
+        <div className="contact-actions">
+          <a
+            className="btn btn-primary"
+            href="mailto:vengateshraj710@gmail.com"
+          >
+            Send Email ↗
+          </a>
+
+          <a
+            className="btn btn-outline"
+            href="https://github.com/vengateshraja710-lang"
+            target="_blank"
+            rel="noreferrer"
+          >
+            GitHub Profile ↗
+          </a>
+        </div>
       </section>
 
       <footer className="footer">
-        <a className="brand" href="#home">VR<span>.</span></a>
+        <a className="brand" href="#home">
+          VR<span>.</span>
+        </a>
+
         <p>Designed & Built by Vengatesh R</p>
+
         <p>© 2026 All Rights Reserved.</p>
       </footer>
     </main>
